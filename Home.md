@@ -161,3 +161,6 @@ public class TokenInfo {
     }
 }
 ```
+
+This example is took from:
+(http://stackoverflow.com/questions/23808460/jwt-json-web-token-library-for-java)[http://stackoverflow.com/questions/23808460/jwt-json-web-token-library-for-java]
