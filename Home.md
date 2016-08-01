@@ -2,7 +2,8 @@ Welcome to the jsontoken wiki!
 
 Here is how to create a jwt, and to verify it and deserialize it:
 
-`import java.security.InvalidKeyException;
+```java
+import java.security.InvalidKeyException;
 import java.security.SignatureException;
 import java.util.Calendar;
 import java.util.List;
@@ -158,4 +159,5 @@ public class TokenInfo {
     public void setExpires(DateTime expires) {
         this.expires = expires;
     }
-}`
+}
+```
